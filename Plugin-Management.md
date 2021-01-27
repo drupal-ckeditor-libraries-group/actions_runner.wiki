@@ -1,0 +1,126 @@
+Steps to add a new plugin:
+- [Create a new repo](/organizations/drupal-ckeditor-libraries-group/repositories/new);
+- Set standardized repo name `CKEditor 4 <plugin_label> plugin for Drupal projects`. Get plugin label from the related plugin page `https://ckeditor.com/cke4/addon/<plugin_name>`;
+- [Create a package at Packagist](https://packagist.org/packages/submit);
+- Add webhook configuration for the new repo;
+- Add entry to the [action runner script](/drupal-ckeditor-libraries-group/actions_runner/blob/master/.github/workflows/manual.yml#L18);
+
+[List of the plugins](/ckeditor/ckeditor4/tree/major/plugins):
+- [ ] a11yhelp
+- [ ] about
+- [ ] adobeair
+- [ ] ajax
+- [ ] autocomplete
+- [ ] autoembed
+- [ ] autogrow
+- [ ] autolink
+- [ ] balloonpanel
+- [ ] balloontoolbar
+- [ ] basicstyles
+- [ ] bbcode
+- [ ] bidi
+- [ ] blockquote
+- [ ] button
+- [ ] clipboard
+- [ ] cloudservices
+- [x] [codesnippet](/drupal-ckeditor-libraries-group/codesnippet)
+- [ ] codesnippetgeshi
+- [x] [colorbutton](/drupal-ckeditor-libraries-group/colorbutton)
+- [ ] colordialog
+- [ ] contextmenu
+- [ ] copyformatting
+- [ ] devtools
+- [ ] dialog
+- [ ] dialogadvtab
+- [ ] dialogui
+- [ ] div
+- [ ] divarea
+- [ ] docprops
+- [ ] easyimage
+- [ ] elementspath
+- [ ] embed
+- [ ] embedbase
+- [ ] embedsemantic
+- [ ] emoji
+- [ ] enterkey
+- [ ] entities
+- [x] [fakeobjects](/drupal-ckeditor-libraries-group/fakeobjects)
+- [ ] filebrowser
+- [ ] filetools
+- [x] [find](drupal-ckeditor-libraries-group/find)
+- [ ] flash
+- [ ] floatingspace
+- [ ] floatpanel
+- [x] [font](/drupal-ckeditor-libraries-group/font)
+- [ ] format
+- [ ] forms
+- [ ] horizontalrule
+- [ ] htmlwriter
+- [ ] iframe
+- [ ] iframedialog
+- [ ] image
+- [ ] image2
+- [ ] imagebase
+- [ ] indent
+- [ ] indentblock
+- [ ] indentlist
+- [ ] justify
+- [ ] language
+- [ ] lineutils
+- [ ] link
+- [ ] list
+- [ ] listblock
+- [ ] liststyle
+- [ ] magicline
+- [ ] mathjax
+- [ ] maximize
+- [ ] mentions
+- [ ] menu
+- [ ] menubutton
+- [ ] newpage
+- [x] [notification](/drupal-ckeditor-libraries-group/notification)
+- [ ] notificationaggregator
+- [ ] pagebreak
+- [ ] panel
+- [x] [panelbutton](/drupal-ckeditor-libraries-group/panelbutton)
+- [ ] pastefromgdocs
+- [ ] pastefromlibreoffice
+- [ ] pastefromword
+- [ ] pastetext
+- [ ] pastetools
+- [ ] placeholder
+- [ ] popup
+- [ ] preview
+- [ ] print
+- [ ] removeformat
+- [ ] resize
+- [ ] richcombo
+- [ ] save
+- [ ] selectall
+- [ ] sharedspace
+- [ ] showblocks
+- [ ] showborders
+- [ ] smiley
+- [ ] sourcearea
+- [ ] sourcedialog
+- [ ] specialchar
+- [ ] stylescombo
+- [ ] stylesheetparser
+- [ ] tab
+- [ ] table
+- [ ] tableresize
+- [ ] tableselection
+- [ ] tabletools
+- [x] [templates](/drupal-ckeditor-libraries-group/templates)
+- [ ] textmatch
+- [ ] textwatcher
+- [ ] toolbar
+- [ ] uicolor
+- [ ] undo
+- [ ] uploadfile
+- [ ] uploadimage
+- [ ] uploadwidget
+- [ ] widget
+- [ ] widgetselection
+- [ ] wysiwygarea
+- [x] [xml](/drupal-ckeditor-libraries-group/xml)
