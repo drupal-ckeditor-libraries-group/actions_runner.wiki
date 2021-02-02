@@ -112,7 +112,7 @@ Steps to add a new plugin:
 - [ ] tableselection
 - [ ] tabletools
 - [x] [templates](/drupal-ckeditor-libraries-group/templates)
-- [ ] textmatch
+- [x] [textmatch](/drupal-ckeditor-libraries-group/textmatch)
 - [ ] textwatcher
 - [ ] toolbar
 - [ ] uicolor
