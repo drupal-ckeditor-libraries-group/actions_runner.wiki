@@ -1,9 +1,9 @@
 Steps to add a new plugin:
 - [Create a new repo](/organizations/drupal-ckeditor-libraries-group/repositories/new);
 - Set standardized repo name `CKEditor 4 <plugin_label> plugin for Drupal projects`. Get plugin label from the related plugin page `https://ckeditor.com/cke4/addon/<plugin_name>`;
+- Add entry to the [action runner script](/drupal-ckeditor-libraries-group/actions_runner/blob/master/.github/workflows/manual.yml#L18);
 - [Create a package at Packagist](https://packagist.org/packages/submit);
 - Add webhook configuration for the new repo;
-- Add entry to the [action runner script](/drupal-ckeditor-libraries-group/actions_runner/blob/master/.github/workflows/manual.yml#L18);
 
 [List of the plugins](/ckeditor/ckeditor4/tree/major/plugins):
 - [ ] a11yhelp
